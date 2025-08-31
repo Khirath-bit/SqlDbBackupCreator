@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SqlDbBackupCreator": {
+      "commandName": "Project",
+      "commandLineArgs": "validate-settings"
+    }
+  }
+}

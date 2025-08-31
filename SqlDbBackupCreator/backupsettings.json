@@ -1,0 +1,9 @@
+﻿{
+    "Connection": "Server=localhost;Database=Test;User Id=Test;Password=Test;",
+    "Backups": [
+        {
+            "Db": "Test",
+            "BackupDirectoryPath": "BackupTest"
+        }
+    ]
+}
